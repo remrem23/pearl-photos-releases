@@ -1,41 +1,43 @@
 # Pearl Photos
 
-**A replacement for the Windows Photos app, made for big photo libraries and iPhones.**
-Plug in your iPhone and get only the new photos. Open a folder of 100,000 pictures and scroll it at once. Find duplicates and bursts, back everything up to another drive. No account, no cloud — everything stays on your computer.
+**A free photo app for Windows that does what you usually pay a subscription for.**
+It sorts your photos by the people in them, puts them on a map, finds duplicates and keeps a backup, all on your own computer. No account, no cloud, no subscription. Open source.
 
 👉 **[Download the latest version](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 and 11 · free public beta · open source (GPL-3.0): [source code](https://github.com/remrem23/pearl-photos) · [по-русски ↓](#pearl-photos-по-русски)
 
 ---
 
-## Why Pearl exists
+## What it does
 
-Pearl started from one everyday annoyance: **getting photos off an iPhone onto a Windows PC.** Every time you plug the phone in, Windows reads the whole phone again, folders show up half-empty, imports stall, Live Photos fall apart into a picture and a separate video, and you never know whether everything actually came over. Then the Photos app itself slows to a crawl on a large library.
+- **People.** Pearl finds faces in your photos and groups them into people, right on your computer. You give the names; when it isn't sure, it asks "Is this Anna?". Type a name in search and see every photo of that person. Faces in the viewer get a frame with the name, and you can mark a face Pearl missed. Off until you turn it on.
+- **Places.** Your photos and videos on a world map or a globe, by the place stored in them, with a year scale. Click a spot to see its photos by month. The map is built in and works without the internet.
+- **Duplicates and similar shots.** Exact copies across all your folders, and bursts of near-identical shots. You decide what to keep, nothing is chosen for you, and removed photos go to Pearl's own trash first.
+- **Backups.** Pearl copies your photos and videos to another drive, a USB disk or a network folder and keeps adding the new ones. The copy is plain folders that open in Explorer, even without Pearl.
+- **iPhone import over a cable that doesn't lose photos.** More on that below.
 
-Pearl fixes exactly that:
+## The iPhone part
+
+Pearl started from one everyday headache: getting photos off an iPhone onto a Windows PC. Windows Photos kept quietly missing photos, and nothing ever said so.
 
 | The headache | What Pearl does |
 | --- | --- |
-| Every import goes through the whole phone again, and you copy the same photos twice. | Pearl remembers what it already brought over and **imports only what's new**. Exact copies are skipped. |
-| Windows shows only part of the iPhone, and you can't tell why. | Pearl **tells you what may be missing, why, and what to do** — iCloud-only photos, "Optimize storage", a phone that listed only part of its folders, the wrong transfer setting. |
-| You don't know if everything came over. | Pearl **compares its count with the iPhone's** and shows how it counted. |
-| A Live Photo becomes two files. | A Live Photo is **one photo** in Pearl, and its motion plays. |
-| The Photos app crawls on tens of thousands of pictures. | Pearl is **built and tested for 100,000-photo libraries**: the grid shows up at once, while Pearl is still reading the folder, and the date scrubber moves through years without freezing. |
-| The same pictures sit in five folders and in twenty near-identical shots. | **Duplicates** finds exact copies and explains which one to keep. **Similar photos** groups bursts and copies of the same shot — you pick the keepers, nothing is chosen for you. |
-| Old family videos on DVDs and in AVI/MPG don't play. | A DVD folder (`VIDEO_TS`) plays **as one movie**; old AVI and MPG files play too. |
-| One dead drive and the photos are gone. | **Backups** copy your photos and videos to another drive, a USB disk or a network folder, and keep adding the new ones. The copy opens in Explorer, even without Pearl. |
+| Right after you plug it in, the iPhone often shows Windows only part of its photos. Windows Photos imports what it got and says nothing. | Pearl **notices when the list looks cut short** and tells you: unplug, wait a few seconds, plug it back in. Nothing is lost. |
+| With iCloud "Optimize iPhone Storage", many originals are only in the cloud and never come over the cable. | Pearl **explains what may be missing and why**, and shows which setting to change. |
+| The iPhone converts photos for the PC: lower-quality JPEG, and photos you already imported come back as "new". | Pearl **warns you** and shows the "Keep Originals" setting. |
+| Every import goes through the whole phone again, and the same photos get copied twice. | Pearl remembers what it already brought over and **imports only what's new**. |
+| You never know if everything came over. | Pearl **compares its count with the iPhone's** and shows how it counted. |
+| A Live Photo turns into two files. | A Live Photo is **one photo** in Pearl, and its motion plays. |
 
 ## What else it does
 
-- **Your folders stay as they are.** Add a folder and Pearl shows it where it is — it never moves, renames or changes your files. New and deleted files are picked up by themselves.
-- **Opens photos instead of the Photos app** with a double click, if you want it to.
-- **HEIC, RAW, JPEG, PNG, animated GIF, videos.**
-- **Search** by file name and camera, in any language. **Favorites**, **albums**, filters.
-- **Trash** — nothing is deleted for good until you say so, and the last clean-up can be undone.
-- **Library health**: catalog backups, restore, and a clear report if something goes wrong.
-- **Updates** inside the app, only if you allow it — with Cancel, the time left, and a download that resumes where it stopped.
+- **Your folders stay as they are.** Add a folder and Pearl shows it where it is. It never moves, renames or changes your files, and it notices new and deleted files by itself.
+- **Old family videos:** a DVD folder (`VIDEO_TS`) plays as one movie; old AVI and MPG files play too.
+- **HEIC, JPEG, PNG, animated GIF and videos.** Opens photos instead of the Photos app with a double click, if you want it to.
+- **Search** by file name, camera or person. **Favorites**, **albums**, filters.
+- **Trash:** nothing is deleted for good until you say so.
+- **Library health:** catalog backups, restore, and a clear report if something goes wrong.
+- **Updates** inside the app, only if you allow it.
 - English and Russian, light and dark theme.
-
-**Coming later:** people (faces) and places (map).
 
 ## Download and install
 
@@ -44,19 +46,23 @@ Pearl fixes exactly that:
 3. The beta is not code-signed yet: if Windows says "Windows protected your PC", choose **More info → Run anyway**.
 4. A new version installs over the old one and keeps your library and settings.
 
-For iPhone videos (HEVC), Windows needs the free **HEVC Video Extensions** from the Microsoft Store — many PCs already have them. Pearl tells you if they're missing.
+For iPhone videos (HEVC), Windows needs the free **HEVC Video Extensions** from the Microsoft Store. Many PCs already have them, and Pearl tells you if they're missing.
 
 ## Privacy
 
-No account, no telemetry, no cloud. Pearl goes online only to check for a new version, and only if you allowed it — it asks GitHub for the latest version number and sends nothing about you. Your photos, file names and logs never leave your computer unless you send a report yourself.
+No account, no telemetry, no cloud. Faces are found on your computer, and "Turn off and erase face data" in Settings removes them. Pearl goes online only to check for a new version, and only if you allowed it: it asks GitHub for the latest version number and sends nothing about you. Your photos, file names and logs never leave your computer unless you send a report yourself.
+
+## Open source
+
+The source code is at **[github.com/remrem23/pearl-photos](https://github.com/remrem23/pearl-photos)** under the GPL-3.0 license, so anyone can check exactly what Pearl does with their photos, build it themselves or help make it better.
 
 ## Support the author
 
-Pearl has no ads and no tracking. If it helps you, you can **[support the author on Ko-fi ☕](https://ko-fi.com/remrem23)** — [more about support](DONATE.md).
+Pearl has no ads and no tracking. If it helps you, you can **[support the author on Ko-fi ☕](https://ko-fi.com/remrem23)**: [more about support](DONATE.md).
 
 ## Found a bug?
 
-In Pearl, press **Report a problem** at the top of the window → **Send to the developer** → drag the report file into **[@PearlPhotosBot](https://t.me/PearlPhotosBot)** on Telegram. Pearl never sends anything by itself — you send the file.
+In Pearl, press **Report a problem** at the top of the window → **Send to the developer** → drag the report file into **[@PearlPhotosBot](https://t.me/PearlPhotosBot)** on Telegram. Pearl never sends anything by itself: you send the file. You can also [open an issue](https://github.com/remrem23/pearl-photos/issues).
 
 > **Beta.** Pearl Photos is nearly done, but it still has bugs. Your reports help a lot.
 
@@ -64,60 +70,66 @@ In Pearl, press **Report a problem** at the top of the window → **Send to the 
 
 # Pearl Photos (по-русски)
 
-**Замена приложению «Фотографии» в Windows — для больших медиатек и iPhone.**
-Подключите iPhone и получите только новые снимки. Откройте папку на 100 000 фото и сразу листайте. Найдите дубликаты и серии, сделайте копию на другой диск. Без аккаунта и облака: всё остаётся на вашем компьютере.
+**Бесплатное приложение для фото на Windows, которое делает то, за что обычно платят по подписке.**
+Оно раскладывает фото по людям, показывает их на карте, находит дубликаты и делает резервную копию, и всё это на вашем компьютере. Без аккаунта, без облака, без подписки. Открытый код.
 
 👉 **[Скачать последнюю версию](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 и 11 · бесплатная открытая бета · открытый код (GPL-3.0): [исходники](https://github.com/remrem23/pearl-photos)
 
-## Зачем нужен Pearl
+## Что умеет
 
-Pearl появился из-за одной ежедневной головной боли: **перенести фото с iPhone на компьютер с Windows.** При каждом подключении Windows заново читает весь телефон, папки видны наполовину, импорт подвисает, Live Photo распадается на фото и отдельный ролик, и непонятно, всё ли перенеслось. А потом само приложение «Фотографии» начинает тормозить на большой медиатеке.
+- **Люди.** Pearl находит лица на снимках и собирает их в людей прямо на вашем компьютере. Имена даёте вы, а когда Pearl не уверен, он спрашивает «Это Аня?». Введите имя в поиске, и увидите все снимки этого человека. В просмотре лица обведены рамкой с именем, а пропущенное лицо можно отметить самому. Раздел выключен, пока вы его не включите.
+- **Места.** Ваши фото и видео на карте мира или глобусе, по месту, записанному в них, со шкалой лет. Щелчок по точке покажет её снимки по месяцам. Карта встроена и работает без интернета.
+- **Дубликаты и похожие снимки.** Точные копии во всех ваших папках и серии почти одинаковых кадров. Что оставить, решаете вы, заранее ничего не отмечено, а убранные снимки сначала попадают в корзину Pearl.
+- **Резервные копии.** Pearl копирует фото и видео на другой диск, USB-диск или в сетевую папку и сам докопирует новое. Копия — это обычные папки, они открываются в Проводнике и без Pearl.
+- **Импорт с iPhone по кабелю, который не теряет снимки.** Подробнее ниже.
 
-Pearl решает именно это:
+## Про iPhone
+
+Pearl появился из-за одной ежедневной головной боли: перенести фото с iPhone на компьютер с Windows. «Фотографии» Windows тихо теряли снимки и ничего об этом не говорили.
 
 | Головная боль | Что делает Pearl |
 | --- | --- |
-| Каждый импорт заново проходит весь телефон, одни и те же фото копируются дважды. | Pearl помнит, что уже перенёс, и **берёт только новое**. Точные копии пропускаются. |
-| Windows видит только часть iPhone, и непонятно почему. | Pearl **объясняет, чего может не хватать, почему и что сделать**: снимки только в iCloud, «Оптимизация хранилища», телефон показал список не полностью, не та настройка переноса. |
+| Сразу после подключения iPhone часто показывает Windows только часть своих фото. «Фотографии» импортируют то, что получили, и молчат. | Pearl **замечает, когда список выглядит обрезанным**, и говорит: отключите кабель, подождите несколько секунд, подключите снова. Ничего не теряется. |
+| При «Оптимизации хранилища» в iCloud многие оригиналы лежат только в облаке и по кабелю не приходят. | Pearl **объясняет, чего может не хватать и почему**, и показывает, какую настройку поменять. |
+| iPhone переводит фото в формат для ПК: JPEG похуже качеством, а уже перенесённые снимки возвращаются как «новые». | Pearl **предупреждает** и показывает настройку «Переносить оригиналы». |
+| Каждый импорт заново проходит весь телефон, одни и те же фото копируются дважды. | Pearl помнит, что уже перенёс, и **берёт только новое**. |
 | Непонятно, всё ли перенеслось. | Pearl **сверяет своё число с числом на iPhone** и показывает, как считал. |
 | Live Photo превращается в два файла. | В Pearl Live Photo — **один снимок**, и его движение воспроизводится. |
-| «Фотографии» тормозят на десятках тысяч снимков. | Pearl **сделан и проверен на медиатеках в 100 000 фото**: сетка видна сразу, пока Pearl ещё читает папку, а ползунок дат листает годы без зависаний. |
-| Одни и те же фото лежат в пяти папках, а похожих кадров — двадцать. | **Дубликаты** находят точные копии и объясняют, какую оставить. **Похожие снимки** собирают серии и копии одного кадра — что оставить, решаете вы, заранее ничего не отмечено. |
-| Старые семейные видео на DVD, в AVI и MPG не открываются. | Папка DVD (`VIDEO_TS`) играет **одним фильмом**, старые AVI и MPG тоже открываются. |
-| Сломался один диск — и фото пропали. | **Резервные копии** переносят фото и видео на другой диск, USB-диск или в сетевую папку и сами докопируют новое. Копия открывается в Проводнике и без Pearl. |
 
 ## Что ещё умеет
 
-- **Ваши папки остаются как есть.** Добавьте папку — Pearl покажет её на месте и никогда не переносит, не переименовывает и не меняет файлы. Новые и удалённые файлы замечает сам.
-- **Открывает фото вместо «Фотографий»** двойным щелчком, если вы этого хотите.
-- **HEIC, RAW, JPEG, PNG, анимированные GIF, видео.**
-- **Поиск** по имени файла и камере на любом языке. **Избранное**, **альбомы**, фильтры.
-- **Корзина** — ничего не удаляется навсегда без вашего решения, последнюю уборку можно отменить.
-- **Состояние медиатеки**: копии каталога, восстановление и понятный отчёт, если что-то пошло не так.
-- **Обновления** внутри программы, только с вашего разрешения: с отменой, временем до конца и докачкой с того же места.
+- **Ваши папки остаются как есть.** Добавьте папку, и Pearl покажет её на месте. Он никогда не переносит, не переименовывает и не меняет файлы, а новые и удалённые файлы замечает сам.
+- **Старые семейные видео:** папка DVD (`VIDEO_TS`) играет одним фильмом, старые AVI и MPG тоже открываются.
+- **HEIC, JPEG, PNG, анимированные GIF и видео.** Если хотите, фото открываются двойным щелчком в Pearl вместо «Фотографий».
+- **Поиск** по имени файла, камере или человеку. **Избранное**, **альбомы**, фильтры.
+- **Корзина:** ничего не удаляется навсегда без вашего решения.
+- **Состояние медиатеки:** копии каталога, восстановление и понятный отчёт, если что-то пошло не так.
+- **Обновления** внутри программы, только с вашего разрешения.
 - Русский и английский, светлая и тёмная тема.
-
-**Позже:** люди (лица) и места (карта).
 
 ## Скачать и установить
 
 1. Откройте **[последнюю версию](https://github.com/remrem23/pearl-photos-releases/releases/latest)** и скачайте `PearlPhotos-…-setup.exe` (рекомендуем) или архив без установки `…-win-x64.zip`.
 2. Windows 10 или 11, 64 бит. Права администратора не нужны, ставить ничего не нужно.
 3. Бета пока без цифровой подписи: если Windows скажет «Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**.
-4. Новая версия ставится поверх старой — медиатека и настройки сохраняются.
+4. Новая версия ставится поверх старой, медиатека и настройки сохраняются.
 
-Для видео с iPhone (HEVC) Windows нужно бесплатное расширение **«Расширения для видео HEVC»** из Microsoft Store — на многих компьютерах оно уже стоит. Если его нет, Pearl подскажет.
+Для видео с iPhone (HEVC) Windows нужно бесплатное расширение **«Расширения для видео HEVC»** из Microsoft Store. На многих компьютерах оно уже стоит, а если его нет, Pearl подскажет.
 
 ## Приватность
 
-Нет аккаунта, телеметрии и облака. Pearl выходит в интернет только для проверки новой версии, и только если вы это разрешили: узнаёт у GitHub номер последней версии и ничего о вас не отправляет. Ваши фото, имена файлов и журналы не покидают компьютер, если вы сами не отправите отчёт.
+Нет аккаунта, телеметрии и облака. Лица ищутся на вашем компьютере, а «Выключить и стереть данные о лицах» в настройках убирает их. Pearl выходит в интернет только для проверки новой версии, и только если вы это разрешили: узнаёт у GitHub номер последней версии и ничего о вас не отправляет. Ваши фото, имена файлов и журналы не покидают компьютер, если вы сами не отправите отчёт.
+
+## Открытый код
+
+Исходный код лежит на **[github.com/remrem23/pearl-photos](https://github.com/remrem23/pearl-photos)** под лицензией GPL-3.0. Любой может сам проверить, что Pearl делает с его фото, собрать программу сам или помочь её улучшить.
 
 ## Поддержать автора
 
-В Pearl нет рекламы и слежки. Если программа вам помогает, можно **[поддержать автора на Ko-fi ☕](https://ko-fi.com/remrem23)** — [подробнее](DONATE.md#поддержать-pearl-photos).
+В Pearl нет рекламы и слежки. Если программа вам помогает, можно **[поддержать автора на Ko-fi ☕](https://ko-fi.com/remrem23)**: [подробнее](DONATE.md#поддержать-pearl-photos).
 
 ## Нашли ошибку?
 
-В Pearl нажмите **«Сообщить о проблеме»** вверху окна → **«Отправить разработчику»** → перетащите файл отчёта в **[@PearlPhotosBot](https://t.me/PearlPhotosBot)** в Telegram. Pearl сама ничего не отправляет — файл отправляете вы.
+В Pearl нажмите **«Сообщить о проблеме»** вверху окна → **«Отправить разработчику»** → перетащите файл отчёта в **[@PearlPhotosBot](https://t.me/PearlPhotosBot)** в Telegram. Pearl сама ничего не отправляет, файл отправляете вы. Можно также [открыть issue](https://github.com/remrem23/pearl-photos/issues).
 
 > **Бета.** Pearl Photos почти готов, но ошибки ещё будут. Ваши отчёты очень помогают.
