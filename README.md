@@ -3,7 +3,7 @@
 **A replacement for the Windows Photos app, made for big photo libraries and iPhones.**
 Plug in your iPhone and get only the new photos. Open a folder of 100,000 pictures and scroll it at once. Find duplicates and bursts, back everything up to another drive. No account, no cloud — everything stays on your computer.
 
-👉 **[Download the latest version](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 and 11 · free public beta · [по-русски ↓](#pearl-photos-по-русски)
+👉 **[Download the latest version](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 and 11 · free public beta · open source (GPL-3.0): [source code](https://github.com/remrem23/pearl-photos) · [по-русски ↓](#pearl-photos-по-русски)
 
 ---
 
@@ -67,7 +67,7 @@ In Pearl, press **Report a problem** at the top of the window → **Send to the 
 **Замена приложению «Фотографии» в Windows — для больших медиатек и iPhone.**
 Подключите iPhone и получите только новые снимки. Откройте папку на 100 000 фото и сразу листайте. Найдите дубликаты и серии, сделайте копию на другой диск. Без аккаунта и облака: всё остаётся на вашем компьютере.
 
-👉 **[Скачать последнюю версию](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 и 11 · бесплатная открытая бета
+👉 **[Скачать последнюю версию](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 и 11 · бесплатная открытая бета · открытый код (GPL-3.0): [исходники](https://github.com/remrem23/pearl-photos)
 
 ## Зачем нужен Pearl
 
