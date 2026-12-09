@@ -1,9 +1,45 @@
-# Pearl Photos
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/readme-header-dark.jpg">
+    <img src="images/readme-header.jpg" width="100%" alt="Pearl Photos: people, places and duplicates. Free, on your own PC.">
+  </picture>
+</p>
 
-**A free photo app for Windows that does what you usually pay a subscription for.**
-It sorts your photos by the people in them, puts them on a map, finds duplicates and keeps a backup, all on your own computer. No account, no cloud, no subscription. Open source.
+<h3 align="center">What others charge a subscription for, free and offline on your own PC.</h3>
 
-👉 **[Download the latest version](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 and 11 · free public beta · open source (GPL-3.0): [source code](https://github.com/remrem23/pearl-photos) · [по-русски ↓](#pearl-photos-по-русски)
+<p align="center">
+  A photo app for Windows. It sorts your photos by the people in them, puts them on a map, finds duplicates
+  and keeps a backup, all on your own computer. No account, no cloud, no subscription. Open source.
+</p>
+
+<p align="center">
+  <a href="https://github.com/remrem23/pearl-photos-releases/releases/latest"><img src="https://img.shields.io/github/v/release/remrem23/pearl-photos-releases?include_prereleases&label=latest%20beta&color=6d5be5" alt="Latest release"></a>
+  <a href="https://github.com/remrem23/pearl-photos/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-6d5be5" alt="License: GPL-3.0"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-6d5be5" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/no%20account%20%C2%B7%20no%20cloud-6d5be5" alt="No account, no cloud">
+</p>
+
+<p align="center">
+  👉 <a href="https://github.com/remrem23/pearl-photos-releases/releases/latest"><b>Download the latest version</b></a>
+  &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; free public beta &nbsp;·&nbsp;
+  <a href="https://github.com/remrem23/pearl-photos">source code</a> &nbsp;·&nbsp;
+  <a href="#pearl-photos-по-русски">по-русски ↓</a>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="images/people.jpg" alt="People: faces grouped into people"><br><sub><b>People</b>: faces found on your PC</sub></td>
+    <td width="33%" align="center"><img src="images/viewer-faces.jpg" alt="Viewer with named face frames"><br><sub><b>Viewer</b>: who is on the photo</sub></td>
+    <td width="33%" align="center"><img src="images/places.jpg" alt="Places: photos on a world map"><br><sub><b>Places</b>: an offline world map</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="images/duplicates.jpg" alt="Duplicates: exact copies"><br><sub><b>Duplicates</b>: you decide what goes</sub></td>
+    <td width="33%" align="center"><img src="images/iphone-import.jpg" alt="iPhone import: only what is new"><br><sub><b>iPhone import</b>: only what is new</sub></td>
+    <td width="33%" align="center"><img src="images/places-month-dark.jpg" alt="A place by month, dark theme"><br><sub><b>Dark theme</b>: a place by month</sub></td>
+  </tr>
+</table>
+
+> **Beta.** Pearl Photos is nearly done, but it still has bugs. Your reports help a lot.
 
 ---
 
@@ -30,6 +66,8 @@ Pearl started from one everyday headache: getting photos off an iPhone onto a Wi
 
 ## What else it does
 
+<p align="center"><img src="images/all-photos-dark.jpg" width="100%" alt="All photos in the dark theme"></p>
+
 - **Your folders stay as they are.** Add a folder and Pearl shows it where it is. It never moves, renames or changes your files, and it notices new and deleted files by itself.
 - **Old family videos:** a DVD folder (`VIDEO_TS`) plays as one movie; old AVI and MPG files play too.
 - **HEIC, JPEG, PNG, animated GIF and videos.** Opens photos instead of the Photos app with a double click, if you want it to.
@@ -43,8 +81,7 @@ Pearl started from one everyday headache: getting photos off an iPhone onto a Wi
 
 1. Open the **[latest release](https://github.com/remrem23/pearl-photos-releases/releases/latest)** and download `PearlPhotos-…-setup.exe` (recommended) or the portable `…-win-x64.zip`.
 2. Windows 10 or 11, 64-bit. No administrator rights, nothing else to install.
-3. The beta is not code-signed yet: if Windows says "Windows protected your PC", choose **More info → Run anyway**.
-4. A new version installs over the old one and keeps your library and settings.
+3. A new version installs over the old one and keeps your library and settings.
 
 For iPhone videos (HEVC), Windows needs the free **HEVC Video Extensions** from the Microsoft Store. Many PCs already have them, and Pearl tells you if they're missing.
 
@@ -64,7 +101,7 @@ Pearl has no ads and no tracking. If it helps you, you can **[support the author
 
 In Pearl, press **Report a problem** at the top of the window → **Send to the developer** → drag the report file into **[@PearlPhotosBot](https://t.me/PearlPhotosBot)** on Telegram. Pearl never sends anything by itself: you send the file. You can also [open an issue](https://github.com/remrem23/pearl-photos/issues).
 
-> **Beta.** Pearl Photos is nearly done, but it still has bugs. Your reports help a lot.
+<sub>The screenshots show a demo library of drawn pictures, not real photos.</sub>
 
 ---
 
@@ -74,6 +111,8 @@ In Pearl, press **Report a problem** at the top of the window → **Send to the 
 Оно раскладывает фото по людям, показывает их на карте, находит дубликаты и делает резервную копию, и всё это на вашем компьютере. Без аккаунта, без облака, без подписки. Открытый код.
 
 👉 **[Скачать последнюю версию](https://github.com/remrem23/pearl-photos-releases/releases/latest)** · Windows 10 и 11 · бесплатная открытая бета · открытый код (GPL-3.0): [исходники](https://github.com/remrem23/pearl-photos)
+
+> **Бета.** Pearl Photos почти готов, но ошибки ещё будут. Ваши отчёты очень помогают.
 
 ## Что умеет
 
@@ -111,8 +150,7 @@ Pearl появился из-за одной ежедневной головно�
 
 1. Откройте **[последнюю версию](https://github.com/remrem23/pearl-photos-releases/releases/latest)** и скачайте `PearlPhotos-…-setup.exe` (рекомендуем) или архив без установки `…-win-x64.zip`.
 2. Windows 10 или 11, 64 бит. Права администратора не нужны, ставить ничего не нужно.
-3. Бета пока без цифровой подписи: если Windows скажет «Windows защитила ваш компьютер», нажмите **Подробнее → Выполнить в любом случае**.
-4. Новая версия ставится поверх старой, медиатека и настройки сохраняются.
+3. Новая версия ставится поверх старой, медиатека и настройки сохраняются.
 
 Для видео с iPhone (HEVC) Windows нужно бесплатное расширение **«Расширения для видео HEVC»** из Microsoft Store. На многих компьютерах оно уже стоит, а если его нет, Pearl подскажет.
 
@@ -131,5 +169,3 @@ Pearl появился из-за одной ежедневной головно�
 ## Нашли ошибку?
 
 В Pearl нажмите **«Сообщить о проблеме»** вверху окна → **«Отправить разработчику»** → перетащите файл отчёта в **[@PearlPhotosBot](https://t.me/PearlPhotosBot)** в Telegram. Pearl сама ничего не отправляет, файл отправляете вы. Можно также [открыть issue](https://github.com/remrem23/pearl-photos/issues).
-
-> **Бета.** Pearl Photos почти готов, но ошибки ещё будут. Ваши отчёты очень помогают.
